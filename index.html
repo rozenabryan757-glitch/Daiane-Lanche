@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Daiane Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Daiane Delivery</h1>
+</header>
+
+<section class="menu">
+
+  <div class="card">
+    <img src="https://i.imgur.com/5Aqgz7o.png">
+    <h2>X-Burguer</h2>
+    <p>R$ 15</p>
+    <button onclick="addItem('X-Burguer', 15)">Adicionar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/0umadnY.png">
+    <h2>X-Salada</h2>
+    <p>R$ 18</p>
+    <button onclick="addItem('X-Salada', 18)">Adicionar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/7yUvePI.png">
+    <h2>Refrigerante</h2>
+    <p>R$ 6</p>
+    <button onclick="addItem('Refrigerante', 6)">Adicionar</button>
+  </div>
+
+</section>
+
+<div class="carrinho-btn" onclick="abrirCarrinho()">
+🛒 <span id="qtd">0</span>
+</div>
+
+<div class="carrinho" id="carrinho">
+  <h2>Seu Pedido</h2>
+  <ul id="lista"></ul>
+  <p id="total">Total: R$ 0</p>
+
+  <input type="text" id="nome" placeholder="Seu nome">
+  <input type="text" id="endereco" placeholder="Seu endereço">
+
+  <button onclick="finalizar()">Finalizar Pedido</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
